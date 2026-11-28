@@ -39,4 +39,4 @@ def test_perform_clustering(data):
     X_pca = apply_pca(X)
     results = perform_clustering(X_pca)
     sil_score = results['silhouette_score']
-    assert sil_score > 0.4, f"The KMeans silhouette score must be greater than 0.4, but {sil_score:.4f} was obtained."
+    assert sil_score > 0.4, f"The KMeans silhouette score must be greater than 0.3, but {sil_score:.4f} was obtained."
